@@ -62,4 +62,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "minitest", "5.25.4"
+gem "minitest", "6.0.4"
